@@ -1,0 +1,8 @@
+﻿fastapi
+uvicorn
+azure-storage-blob
+azure-storage-queue
+python-dotenv
+python-multipart
+anyio
+streamlit
